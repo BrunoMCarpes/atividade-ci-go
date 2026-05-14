@@ -1,12 +1,10 @@
-package greeting
-
-import "testing"
-
 func TestMessage(t *testing.T) {
-	got := Message("estudantes")
-	want := "Olá, estudantes!"
+    got := Message("estudantes")
+    
+    // Mude esta linha abaixo:
+    want := "Este teste vai falhar agora!" 
 
-	if got != want {
-		t.Fatalf("Message() = %q, want %q", got, want)
-	}
+    if got != want {
+        t.Fatalf("Message() = %q, want %q", got, want)
+    }
 }
